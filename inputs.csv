@@ -1,0 +1,24 @@
+dataset,group,n,classes,file,columns_1_based,dimensions,sha256,source
+100Leaves,A,1600,100,100Leaves.mat,1 2 3,64 64 64,8ebdbcd72497dc77dca70e1e060ffc6f1cd527315bff376551e841660ff13f44,https://github.com/ljisxz/MGOCS
+MSRCV1,A,210,7,MSRC_v1.mat,1 2 3 4 5,24 576 512 256 254,842535f35c754fc880bb83a9be4e118715931841450a3ac7c78ba2b6521707a3,https://github.com/ljisxz/MGOCS
+BBC,A,685,5,BBC.mat,1 2 3 4,4659 4633 4665 4684,adeab6703a0ce66f5f60361b99584d49294cf1377c37d95ddceea733baf1e5ee,https://github.com/ljisxz/MGOCS
+BBCsport,A,544,5,BBCSport_collection.mat,1 2,3183 3203,98dbf2c405c132cc7e6558fd5da904626e7069915c510392e71baeaf4925d708,https://github.com/ChuanbinZhang/Multi-view-datasets
+ORL,A,400,40,ORL_mtv.mat,1 2 3,4096 3304 6750,30902bfb39210839c7bfdfaa0946fd8dc53eddbaf5a9de5a6f5d5cd2c8a75fcb,https://github.com/lslrh/RMSL/blob/master/dataset/ORL_mtv.mat
+Scene-15,A,4485,15,Scene-15.mat,1 2 3,20 59 40,938c18729db3c8659f52d25bf481c127cd662281c7308f3c4f9bffbaa0189e0b,https://github.com/Wenhua-Dong/APS-MVC
+3sources,B,169,6,3sources.mat,1 2 3,3560 3631 3068,4f47514d56b63b0c7417f23c2fd2f6d4d9b8a9ecff06515e05c4e8a70a7eee0f,https://github.com/ljisxz/MGOCS
+Reuters,B,1200,6,Reuters.mat,1 2 3 4 5,2000 2000 2000 2000 2000,5e9bff4db1c25c5e73ec3d6eeded627e520ff312d4ab0fff27e31923d6419737,https://github.com/ljisxz/MGOCS
+Handwritten,B,2000,10,Handwritten.mat,1 2 3 4 5 6,216 76 64 6 240 47,6092a69891afa22785bffd5a4348f52d49a764aa5d40751ec2c4dc0f6ed48a44,https://github.com/ChuanbinZhang/Multi-view-datasets
+Caltech101-7,B,1474,7,Caltech101-7.mat,1 2 3 4 5 6,48 40 254 1984 512 928,47ad154415474857dcc9ab9a03b507705cd96f821c5c889e7fa576e505cea78e,https://github.com/ChuanbinZhang/Multi-view-datasets
+Yale,C,165,15,Yale.mat,1 2 3,4096 3304 6750,ea2f1fe6b3da152245e5140e764f03d1dedd198b52f9f93d5e16118c76f5c154,https://github.com/ChuanbinZhang/Multi-view-datasets
+WebKB,C,1051,2,WebKB.mat,1 2,1840 3000,a1a3e7c50dac79ade224d556e1ff371a190fbb56c174eadfe05bad74bcec52ea,https://github.com/ChuanbinZhang/Multi-view-datasets
+Movies,C,617,17,Movies.mat,1 2,1878 1398,7922e27da06361c0d74b5dd6477e6485d1f73a96cf0164e280e5b38864ffcbad,https://github.com/ChuanbinZhang/Multi-view-datasets
+Prokaryotic,C,551,4,Prokaryotic.mat,1 2 3,393 3 438,20471598a8c819fb35e94f102cda4300a3b4f2cd185d3cbe0ea06e0349a7ed7c,https://github.com/ChuanbinZhang/Multi-view-datasets
+OutdoorScene,C,2688,8,OutdoorScene.mat,1 2 3 4,512 432 256 48,dbe0406747008da96b88e9c3bfda166369acd883c92d93704ac1c458ab3b0498,https://github.com/ChuanbinZhang/Multi-view-datasets
+MNIST-4,C,4000,4,MNIST-4.mat,1 2 3,30 9 30,7dbb45040d6ecd41f68f6076efeabe78b466721894dde382b9a258ce10b22502,https://github.com/ChuanbinZhang/Multi-view-datasets
+ACM,D,3025,3,ACM.mat,1 2 3 4 5,1870 3025 3025 3025 3025,026829f1ca80cae76c0298b2cd135dc851b9dfcf927a9550f0db543b9ecfbd89,https://github.com/ChuanbinZhang/Multi-view-datasets
+CiteSeer,D,3312,6,CiteSeer.mat,1 2,3312 3703,ca42d050f27aa0ae5d23855e93aa8b3bec4fb73ac6487b56c2ea6042d11cd77b,https://github.com/ChuanbinZhang/Multi-view-datasets
+NUS-WIDE,D,2400,12,NUS-WIDE.mat,1 2 3 4 5,64 144 73 128 225,f1171f38374ea3645975de25ebc4b71f077a4365270906d6aadfc76118b7cf84,https://github.com/ChuanbinZhang/Multi-view-datasets
+ProteinFold,D,694,27,ProteinFold.mat,1 2 3 4 5 6 7 8 9 10 11 12,27 27 27 27 27 27 27 27 27 27 27 27,07522212f7fab626684ab07b030b47902a5ae75d1b4215ec947e919dcfe05dcf,https://github.com/ChuanbinZhang/Multi-view-datasets
+Wikipedia,D,2866,10,Wikipedia.mat,1 2,128 10,6eed8527704611dff921243d86dbec5621312b8c6636086ae3677508b5d3cb03,https://github.com/ChuanbinZhang/Multi-view-datasets
+Handwritten5,Table 2 only,2000,10,Handwritten.mat,5 1 2 6 4,240 216 76 47 6,6092a69891afa22785bffd5a4348f52d49a764aa5d40751ec2c4dc0f6ed48a44,https://github.com/ChuanbinZhang/Multi-view-datasets
+LandUse-21,Table 2 only,2100,21,LandUse-21.mat,2 3 1,59 40 20,6441fc42e84a83729e5a6436f4c1544dcc3fe115558458495b165677a732b67f,https://github.com/XLearning-SCU/2021-CVPR-Completer/blob/main/data/LandUse-21.mat
