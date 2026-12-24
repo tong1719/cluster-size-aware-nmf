@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+*.mat
+*.npz
+*.csv
+!inputs.csv
