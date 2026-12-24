@@ -1,6 +1,8 @@
 # Nonnegative matrix factorization with cluster-size-aware sample weighting for multi-view clustering
 
-This repository implements the proposed method and five ablations with spectral initialization. A sample's weight depends on how many of its neighbors belong to its cluster and how many would be expected given the cluster size. Moving a sample changes both quantities. The solver updates the affected clusters and their neighbors incrementally.
+**CSAW-NMF** stands for **Cluster-Size-Aware Weighted Nonnegative Matrix Factorization**. This repository implements CSAW-NMF and five ablations for multi-view clustering with spectral initialization.
+
+A sample's weight depends on how many of its neighbors belong to its cluster and how many would be expected given the cluster size. Moving a sample changes both quantities. The solver updates the affected clusters and their neighbors incrementally.
 
 ## Quick start
 
@@ -42,12 +44,14 @@ The panel comprises six variants on 21 datasets and the proposed method on two a
 
 | Variant | Description |
 | --- | --- |
-| full | Proposed model (default) |
+| full | CSAW-NMF (default) |
 | pooled | Remove the cluster-size denominator |
 | unweighted | Use uniform weights without a support term |
 | add | Add the support term separately from the reconstruction term |
 | original | Retain only the original views in the factorization |
 | walk | Retain only the two-step random walk representation in the factorization |
+
+The label `Proposed` in the CSV files and console output refers to CSAW-NMF. This keeps the results compatible with the original experimental records.
 
 ## Implementation
 
